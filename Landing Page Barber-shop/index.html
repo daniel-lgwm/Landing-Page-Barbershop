@@ -1,0 +1,104 @@
+<DOCTYPE html!>
+    <html>
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport"
+            content="width=device-width,
+            initial-scale=1.0">
+            <link rel="stylesheet" href="styles.css">
+        </head>
+        <body>
+        <section class="fundo">
+                <div class="tema-container">
+                    <span class="texto-tema" data-translate="dark">Altenar Modo</span>
+                <button id="toggle-theme" class="botao-tema">
+                <span class="bola"></span>
+                </button>
+                </div>
+               <div class="bandeiras">
+                <p class="text-language">PT/EN</p>
+                <button class="traduzir" id="pt">
+                    <img class="flag" src="./assets/bandeirabrasil.png" 
+                    alt="português">
+                </button>
+                <button class="traduzir" id="en">
+                    <img class="flag" src="./assets/bandeiraestadosunidos.png"
+                    alt="english">
+                </button>
+               </div>
+                <div class="skill">
+                    <h1 class="comeco" data-translate="title">Tradição e modernidade a cada corte</h1>
+                    <h2 data-translate="about">Sobre</h2>
+                    <p id="descricao1" data-translate="description01">Uma barbearia moderna que combina tradição, estilo e atendimento de qualidade. O espaço foi projetado para oferecer conforto e praticidade, proporcionando uma experiência diferenciada para clientes que buscam cortes de cabelo, barba e cuidados pessoais realizados por profissionais qualificados.</p><br>
+                    <p id="descricao2" data-translate="description02">Com um ambiente acolhedor e serviços personalizados, a barbearia atende diferentes estilos e preferências, utilizando técnicas atualizadas e produtos de alta qualidade. O compromisso com a excelência garante resultados que valorizam a aparência e a confiança de cada cliente</p>
+                </div>
+                <div class="servicos-precos">
+                    <h2 data-translate="titlecard">Serviços & Preços</h2>
+                    <p data-translate="aboutdescription">Conheça nossos serviços e escolha a opção ideal para renovar o seu estilo com praticidade</p>
+                    <div class="cards-servicos">
+                        <div class="card-servico">
+                            <h3 data-translate="titlecards01">Corte Tradicional</h3>
+                            <p data-translate="descriptioncard01">Visual Limpo, acabamento preciso e estilo para o dia a dia.</p>
+                            <span data-translate="price01">R$35,00</span>
+                        </div>
+                        
+                        <div class="card-servico">
+                            <h3 data-translate="titlecards02">Barba Completa</h3>
+                            <p data-translate="descriptioncard02">Desenho, alinhamento e finalização para valorizar seu visual.</p>
+                            <span data-translate="price02">R$25,00</span>
+                        </div>
+
+                        <div class="card-servico">
+                            <h3 data-translate="titlecards03">Corte + Barba</h3>
+                            <p data-translate="descriptioncard03">Combinação perfeita para um atendimento completo e sofisticado.</p>
+                            <span data-translate="price03">R$50,00</span>
+                        </div>
+
+                        <div class="card-servico">
+                            <h3 data-translate="titlecards04">Acabamento</h3>
+                            <p data-translate="descriptioncard04">Ajustes rápidos para manter o corte e a barba sempre em dia.</p>
+                            <span data-translate="price04">R$15,00</span>
+                        </div>
+
+                        <div class="card-servico">
+                            <h3 data-translate="titlecards05">Sombrancelha</h3>
+                            <p data-translate="descriptioncard05">Correção e definição discreta para valorizar expreessão e harmonizar o visual.</p>
+                            <span data-translate="price05">R$10,00</span>
+                        </div>
+                        <div class="card-servico">
+                            <h3 data-translate="titlecards06">Hidratação Capilar</h3>
+                            <p data-translate="descriptioncard06">Tratamento para fortalecer os fios, reduzir o ressecamento e deixar o cabelo mais saudável e com brilho.</p>
+                            <span data-translate="price06">R$20,00</span>
+                        </div>
+                    </div>
+                </div>
+                </section>
+             <section id="agendamento" class="agendamento">
+                <h2 data-translate="agendatime">Agende seu Horário</h2>
+                <p class="subtítulo-agendamento" data-translate="descriptionagenda">Escolha a data, o horário e preencha seus dados para simular um agendamento.</p>
+                <form class="form-agendamento">
+                    <input type="text" placeholder="seu nome" data-translate="name">
+                    <select>
+                        <option value="" data-translate="selectoption">Selecione um serviço</option>
+                        <option data-translate="option01">Corte Tradicional</option>
+                        <option data-translate="option02">Barba Completa</option>
+                        <option data-translate="option03">Corte + Barba</option>
+                        <option data-translate="option04">Acabamento</option>
+                        <option data-translate="option05">Sombrancelha</option>
+                        <option data-translate="option06">Hidratação Capilar</option>
+                    </select>
+                    <input type="date" id="data" placeholder="Escolha uma data" data-translate="data">
+                    <input type="time" id="hora" placeholder="Escolha um horário" data-translate="time">
+                    <button type="submit" data-translate="confirmagenda">Confirmar agendamento</button>
+                </form>
+                <p class="aviso" data-translate="attention">
+                    *Este é um Projeto fictício para fins de portfólio. Nenhum agendamento é Real.
+                </p>
+            </section>
+            <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+            <script 
+            src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+             <script src="script.js"></script>
+        </body>
+    </html>
